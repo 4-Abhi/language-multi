@@ -1,0 +1,16 @@
+{
+  "person_Details": "Personal Details",
+  "fullName": "FullName",
+  "mobileNo":"MobileNo",
+  "email": "Email",
+  "gender":"Gender",
+  "age":"Age",
+  "state":"State",
+  "city":"City",
+  "lifeCycle_habits":"2 Lifestyle & Habits",
+  "tabocco":"Do you smoke or consume tobacco?",
+ "alcohol": "Do you consume alcohol?",
+ "activityLevel":"Select activity level"
+  
+
+}
